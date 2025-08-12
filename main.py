@@ -1,5 +1,3 @@
-print("***************SURAJKUND INTERNATIONAL SCHOOL MANAGEMENT***************")
-
 # creating database
 import mysql.connector as sql
 mydb = sql.connect(host='localhost', user='your_user', passwd='your_pass', database='school_management')
